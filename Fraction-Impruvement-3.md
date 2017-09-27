@@ -12,4 +12,6 @@ Maneja fracciones matemáticas
 
 Dos fracciones son equivalentes cuando el producto de extremos es igual al producto de medios
 
+![Equivalentes](https://cdnblog-199133.c.cdn77.org/blog/wp-content/uploads/fracciones-equivalentes-5.png)
+
 
