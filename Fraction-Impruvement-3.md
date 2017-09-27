@@ -5,9 +5,11 @@ Maneja fracciones matemáticas
 
 # Mejora en la Clase Fraction 3
 
-* Incluir métodos como isPropia, isImpropia. Las fracciones propias son aquellas cuyo numerador es menor que el denominador, y las fracciones impropias el resto
-* Incluir el método isEquivalente. Dos fracciones son equivalentes cuando el producto de extremos es igual al producto de medios
-* Incluir métodos para comparar fracciones: mayor, menor
-* Incluir métodos para sumar, restar, multiplicar o dividir fracciones
+1. Incluir el método `isEquivalente`
+2. Incluir el método `testIsEquivalente` para realizar el test unitario de el test unitario de `isEquivalente`
 
-> La mejora debe ir acompañada con sus ampliaciones de test
+[fracciones equivalentes](https://www.smartick.es/blog/matematicas/recursos-didacticos/fracciones-equivalentes-2/)
+
+Dos fracciones son equivalentes cuando el producto de extremos es igual al producto de medios
+
+
