@@ -11,7 +11,9 @@ Es responsabilidad del arquitecto realizar los test de cada clase en su versión
 
 ***
 Ampliaciones serán las siguientes:
-[Point](Es responsabilidad del arquitecto realizar los test de cada clase en su versión inicial Las posibles ampliaciones podrían ser las siguientes:)
+* [Mejoras en la Clase Point](https://github.com/socrtx/IWVG.SwC.socrtx/wiki/Point-Improvement)
+* [Mejoras en la Clase Point](https://github.com/socrtx/IWVG.SwC.socrtx/wiki/Point-Improvement)
+* [Mejoras en la Clase Point](https://github.com/socrtx/IWVG.SwC.socrtx/wiki/Point-Improvement)
 
 
 
