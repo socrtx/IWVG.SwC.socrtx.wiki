@@ -1,3 +1,8 @@
+# Fraction
+maneja fracciones matemáticas
+
+***
+
 # Mejoras en la Clase Fraction
 
 * Incluir métodos como isPropia, isImpropia. Las fracciones propias son aquellas cuyo numerador es menor que el denominador, y las fracciones impropias el resto
