@@ -3,7 +3,7 @@ Almacena un identificador, el nombre y apellido, controlando el formato del mism
 
 ***
 
-# Mejoras en la Clase User 
+# Mejoras en la Clase User 1
 * Presentar el nombre en mayúsculas
 * Incluir métodos con otras formas de presentar el nombre completo
 * Permitir nombres compuestos, separados por blancos y controlar las mayúsculas y minúsculas
