@@ -17,12 +17,12 @@ Ampliaciones serán las siguientes:
 y TRES ampliaciones para Fraction, una para cada programador. 
 
 
-* [1ª ampliación para las clases Point](../wiki/Point-Improvement)
-* [1ª ampliación para las clases User](../wiki/User-Improvement)
-* [1ª ampliación para las clases DecimalCollection](../wiki/DecimalCollection-Improvement)
-* [1ª ampliación para las Fraction](../wiki/Point-Improvement)
-* [2ª ampliación para las Fraction](../wiki/Point-Improvement)
-* [3ª ampliación para las Fraction](../wiki/Point-Improvement)
+* [1ª ampliación para las clases Point](../wiki/Point-Improvement-1)
+* [1ª ampliación para las clases User](../wiki/User-Improvement-1)
+* [1ª ampliación para las clases DecimalCollection](../wiki/DecimalCollection-Improvement-1)
+* [1ª ampliación para las Fraction](../wiki/Point-Improvement-1)
+* [2ª ampliación para las Fraction](../wiki/Point-Improvement-2)
+* [3ª ampliación para las Fraction](../wiki/Point-Improvement-3)
 
 **Cada ampliación de clase debe ir acompañada con sus ampliaciones de test y su explicación en la wiki.**
 
