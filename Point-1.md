@@ -1,7 +1,6 @@
 # Point
 Maneja coordenadas de dos dimensiones, ofreciendo diversas funcionalidades
 
-
 ***
 # Mejora en la clase Point 1
 
