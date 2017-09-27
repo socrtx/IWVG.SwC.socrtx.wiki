@@ -1,5 +1,5 @@
-**User**
-almacena un identificador, el nombre y apellido, controlando el formato del mismo y mostrando diferentes representaciones
+# User
+Almacena un identificador, el nombre y apellido, controlando el formato del mismo y mostrando diferentes representaciones
 
 ***
 
