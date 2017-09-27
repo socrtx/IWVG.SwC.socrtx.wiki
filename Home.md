@@ -24,7 +24,7 @@ y TRES ampliaciones para Fraction, una para cada programador.
 * [2ª ampliación para las Fraction](../wiki/Point-Improvement)
 * [3ª ampliación para las Fraction](../wiki/Point-Improvement)
 
-Cada ampliación de clase debe ir acompañada con sus ampliaciones de test y su explicación en la wiki.
+**Cada ampliación de clase debe ir acompañada con sus ampliaciones de test y su explicación en la wiki.**
 
 ***
 > Es responsabilidad del Arquitecto finalizar la ampliación del proyecto :-o.
