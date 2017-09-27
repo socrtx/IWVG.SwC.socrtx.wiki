@@ -1,5 +1,5 @@
 # Fraction
-maneja fracciones matemáticas
+Maneja fracciones matemáticas
 
 ***
 
