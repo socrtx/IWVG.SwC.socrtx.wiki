@@ -11,10 +11,20 @@ En la actualidad, el proyecto consta de cuatro clases:
 
 ***
 Ampliaciones serán las siguientes:
-* [Mejoras en la Clase Point](../wiki/Point-Improvement)
-* [Mejoras en la Clase User](../wiki/User-Improvement)
-* [Mejoras en la Clase DecimalCollection](../wiki/DecimalCollection-Improvement)
-* [Mejoras en la Clase Fraction](../wiki/Point-Improvement)
+1 ampliación para las clases Point
+1 ampliación para las clases User 
+1 ampliación para las clasesDecimalCollection, 
+y TRES ampliaciones para Fraction, una para cada programador. 
+
+
+* [1ª ampliación para las clases Point](../wiki/Point-Improvement)
+* [1ª ampliación para las clases User](../wiki/User-Improvement)
+* [1ª ampliación para las clasesDecimalCollection](../wiki/DecimalCollection-Improvement)
+* [1ª ampliación para las Fraction](../wiki/Point-Improvement)
+* [2ª ampliación para las Fraction](../wiki/Point-Improvement)
+* [3ª ampliación para las Fraction](../wiki/Point-Improvement)
+
+Cada ampliación de clase debe ir acompañada con sus ampliaciones de test y su explicación en la wiki.
 
 ***
 > Es responsabilidad del Arquitecto finalizar la ampliación del proyecto :-o.
