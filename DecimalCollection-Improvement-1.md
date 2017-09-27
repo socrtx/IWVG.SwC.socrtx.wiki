@@ -2,7 +2,7 @@
 Maneja una colección de valores decimales de tipo doublela Clase DecimalCollection
 
 ***
-# Mejoras en la Clase DecimalCollection 
+# Mejora en la Clase DecimalCollection 1
 
 * Incluir métodos como menor, multiplicar, tamaño, media...
 
