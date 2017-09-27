@@ -6,8 +6,8 @@ En la actualidad, el proyecto consta de cuatro clases:
 * **DecimalCollection**, maneja una colección de valores decimales de tipo double
 * **Fraction**, maneja fracciones matemáticas
 
-***
-Es responsabilidad del arquitecto realizar los test de cada clase en su versión inicial
+
+> Es responsabilidad del arquitecto realizar los test de cada clase en su versión inicial
 
 ***
 Ampliaciones serán las siguientes:
@@ -16,5 +16,6 @@ Ampliaciones serán las siguientes:
 * [Mejoras en la Clase DecimalCollection](../wiki/DecimalCollection-Improvement)
 * [Mejoras en la Clase Fraction](../wiki/Point-Improvement)
 
-Es responsabilidad del Arquitecto finalizar la ampliación del proyecto :-o.
+***
+> Es responsabilidad del Arquitecto finalizar la ampliación del proyecto :-o.
 
