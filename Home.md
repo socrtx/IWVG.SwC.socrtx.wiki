@@ -6,3 +6,12 @@ En la actualidad, el proyecto consta de cuatro clases:
 * **DecimalCollection**, maneja una colección de valores decimales de tipo double
 * **Fraction**, maneja fracciones matemáticas
 
+***
+Es responsabilidad del arquitecto realizar los test de cada clase en su versión inicial
+
+***
+Ampliaciones serán las siguientes:
+[Point](Es responsabilidad del arquitecto realizar los test de cada clase en su versión inicial Las posibles ampliaciones podrían ser las siguientes:)
+
+
+
