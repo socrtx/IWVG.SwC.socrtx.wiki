@@ -9,3 +9,5 @@ maneja fracciones matemáticas
 * Incluir el método isEquivalente. Dos fracciones son equivalentes cuando el producto de extremos es igual al producto de medios
 * Incluir métodos para comparar fracciones: mayor, menor
 * Incluir métodos para sumar, restar, multiplicar o dividir fracciones
+
+> La mejora debe ir acompañada con sus ampliaciones de test
