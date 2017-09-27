@@ -19,7 +19,7 @@ y TRES ampliaciones para Fraction, una para cada programador.
 
 * [1ª ampliación para las clases Point](../wiki/Point-Improvement)
 * [1ª ampliación para las clases User](../wiki/User-Improvement)
-* [1ª ampliación para las clasesDecimalCollection](../wiki/DecimalCollection-Improvement)
+* [1ª ampliación para las clases DecimalCollection](../wiki/DecimalCollection-Improvement)
 * [1ª ampliación para las Fraction](../wiki/Point-Improvement)
 * [2ª ampliación para las Fraction](../wiki/Point-Improvement)
 * [3ª ampliación para las Fraction](../wiki/Point-Improvement)
