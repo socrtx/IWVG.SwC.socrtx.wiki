@@ -16,5 +16,5 @@ Ampliaciones serán las siguientes:
 * [Mejoras en la Clase DecimalCollection](../wiki/DecimalCollection-Improvement)
 * [Mejoras en la Clase Fraction](../wiki/Point-Improvement)
 
-
+Es responsabilidad del Arquitecto finalizar la ampliación del proyecto :-o.
 
