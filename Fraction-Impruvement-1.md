@@ -3,7 +3,7 @@ Maneja fracciones matemáticas
 
 ***
 
-# Mejoras en la Clase Fraction
+# Mejora en la Clase Fraction 1
 
 * Incluir métodos como isPropia, isImpropia. Las fracciones propias son aquellas cuyo numerador es menor que el denominador, y las fracciones impropias el resto
 * Incluir el método isEquivalente. Dos fracciones son equivalentes cuando el producto de extremos es igual al producto de medios
